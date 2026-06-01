@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37012.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Sistema_de_garantia_y_Devoluciones", "Sistema_de_garantia_y_Devoluciones\Sistema_de_garantia_y_Devoluciones.csproj", "{72EFD59E-3BF0-4B6E-BDC3-972B7DDA594A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{72EFD59E-3BF0-4B6E-BDC3-972B7DDA594A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{72EFD59E-3BF0-4B6E-BDC3-972B7DDA594A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{72EFD59E-3BF0-4B6E-BDC3-972B7DDA594A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{72EFD59E-3BF0-4B6E-BDC3-972B7DDA594A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {79AE343A-9EFD-4083-B81C-D64F44F1E018}
+	EndGlobalSection
+EndGlobal
